@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Nunito_Sans, Open_Sans, Work_Sans } from "next/font/google";
 import "./globals.css";
+import { NavBar } from "./components/home/NavBar";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const Nunito = Nunito_Sans({
+  variable: "--font-nunito",
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const Work = Work_Sans({
+  variable: "--font-work",
   subsets: ["latin"],
 });
 
@@ -25,8 +26,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${Nunito.variable} ${Work.variable} antialiased`}
       >
+        <NavBar />
         {children}
       </body>
     </html>

@@ -1,0 +1,71 @@
+import {
+  BrainCircuit,
+  FileCheck2,
+  ListTodo,
+  ChartNoAxesCombined
+} from "lucide-react";
+
+const feature = [
+  {
+    title: "Évaluation CV",
+    description:
+      "Score de compatibilité avec les offres et conseils personnalisés pour réussir.",
+    icon: <FileCheck2 className="size-6" />,
+  },
+  {
+    title: "CV ATS-Friendly",
+    description:
+      "Optimisation pour les systèmes de recrutement modernes et algorithmes d'embauche.",
+    icon: <ChartNoAxesCombined className="size-6" />,
+  },
+  {
+    title: "IA Assistante",
+    description:
+      "Conseils personnalisés et coaching de carrière avec intelligence artificielle avancée.",
+    icon: <BrainCircuit className="size-6" />,
+  },
+  {
+    title: "Gestion Candidatures",
+    description:
+      "Suivi complet et organisation intelligente de toutes vos démarches professionnelles.",
+    icon: <ListTodo className="size-6" />,
+  },
+];
+
+const OurServices = () => {
+  return (
+    <section className="min-h-screen mt-8">
+      <div className="mb-8">
+        <div className="flex w-full flex-col items-center mb-16">
+          <div className="flex flex-col items-center space-y-2 text-center md:max-w-3xl md:text-center">
+            <h2 className="text-3xl md:text-5xl text-primary font-work font-bold">
+              Ce que nous faisons
+            </h2>
+          </div>
+        </div>
+        <div className="mx-auto grid max-w-5xl gap-6 md:grid-cols-2">
+          {feature.map((feature, idx) => (
+            <div
+              className="bg-white flex flex-col justify rounded-lg p-6  md:p-8"
+              key={idx}
+            >
+              <span className="bg-hover text-white mb-6 flex size-11 items-center justify-center rounded-full">
+                {feature.icon}
+              </span>
+              <div>
+                <h3 className="text-lg font-medium md:text-2xl font-work text-primary">
+                  {feature.title}
+                </h3>
+                <p className="mt-2 font-nunito text-hover">
+                  {feature.description}
+                </p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export { OurServices };
