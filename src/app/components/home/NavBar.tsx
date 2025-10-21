@@ -7,10 +7,9 @@ import { cn } from "@/lib/utils";
 
 const menuItems = [
   { name: "Acceuil", href: "#" },
-  { name: "Offers", href: "#offers" },
-  { name: "Activities", href: "#activities" },
-  { name: "Packs", href: "#packs" },
-  { name: "About", href: "#about" },
+  { name: "À propos", href: "#about" },
+  { name: "Nos formules", href: "#pricing" },
+  { name: "Contactez-Nous", href: "#contact" },
 ];
 
 export const NavBar = () => {
@@ -42,22 +41,20 @@ export const NavBar = () => {
               <Link
                 href="/"
                 aria-label="home"
-                className={cn("flex items-center space-x-2 text-primary hover:text-hover font-extrabold",
+                className={cn("flex items-center text-xl space-x-2 text-primary hover:text-hover font-extrabold",
                 )}
               >
-                CV Realite
+                CV Réalité
               </Link>
 
               <button
                 onClick={() => setMenuState(!menuState)}
                 aria-label={menuState == true ? "Close Menu" : "Open Menu"}
-                className="relative z-20 -m-2.5 -mr-4 block cursor-pointer p-2.5 lg:hidden"
+                className="relative z-20 -m-2.5 -mr-4 block cursor-pointer p-2.5 lg:hidden "
               >
-                <Menu className={cn("in-data-[state=active]:rotate-180 in-data-[state=active]:scale-0 in-data-[state=active]:opacity-0 m-auto size-6 duration-200",
-                    isScrolled ? 'text-[#f2cb8a]' : 'text-white'
+                <Menu className={cn("in-data-[state=active]:rotate-180 in-data-[state=active]:scale-0 in-data-[state=active]:opacity-0 m-auto size-6 duration-200 text-primary",
                 )} />
-                <X className={cn("in-data-[state=active]:rotate-0 in-data-[state=active]:scale-100 in-data-[state=active]:opacity-100 absolute inset-0 m-auto size-6 -rotate-180 scale-0 opacity-0 duration-200",
-                    isScrolled ? 'text-[#f2cb8a]' : 'text-white'
+                <X className={cn("in-data-[state=active]:rotate-0 in-data-[state=active]:scale-100 in-data-[state=active]:opacity-100 absolute inset-0 m-auto size-6 -rotate-180 scale-0 opacity-0 duration-200 text-primary",
                 )} />
               </button>
             </div>
@@ -85,7 +82,7 @@ export const NavBar = () => {
                     <li key={index}>
                       <Link
                         href={item.href}
-                        className="text-muted-foreground hover:text-accent-foreground block duration-150"
+                        className="text-primary hover:text-hover block duration-150"
                       >
                         <span>{item.name}</span>
                       </Link>

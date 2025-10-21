@@ -34,22 +34,22 @@ const feature = [
 
 const OurServices = () => {
   return (
-    <section className="min-h-screen mt-8">
-      <div className="mb-8">
+    <section id="about" className="min-h-screen md:min-h-fit lg:min-h-screen lg:mt-8">
+      <div className="mb-16">
         <div className="flex w-full flex-col items-center mb-16">
           <div className="flex flex-col items-center space-y-2 text-center md:max-w-3xl md:text-center">
-            <h2 className="text-3xl md:text-5xl text-primary font-work font-bold">
-              Ce que nous faisons
+            <h2 className="text-2xl md:text-5xl text-primary font-work font-bold">
+              Pourquoi choisir CVRéalité ?
             </h2>
           </div>
         </div>
-        <div className="mx-auto grid max-w-5xl gap-6 md:grid-cols-2">
+        <div className="mx-auto  grid w-[80%] lg:max-w-5xl gap-6 md:grid-cols-2">
           {feature.map((feature, idx) => (
             <div
               className="bg-white flex flex-col justify rounded-lg p-6  md:p-8"
               key={idx}
             >
-              <span className="bg-hover text-white mb-6 flex size-11 items-center justify-center rounded-full">
+              <span className="bg-hover text-white mb-2 lg:mb-6 flex size-11 items-center justify-center rounded-full">
                 {feature.icon}
               </span>
               <div>

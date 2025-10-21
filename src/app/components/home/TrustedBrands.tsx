@@ -22,7 +22,7 @@ interface Logos3Props {
 }
 
 const TrustedBrands = ({
-  heading = "Nos entreprises partenaires",
+  heading = "Reconnu par ces entreprises",
   logos = [
     {
       id: "logo-1",
@@ -70,13 +70,13 @@ const TrustedBrands = ({
 }: Logos3Props) => {
   return (
     <section className="mb-20">
-      <div className="my-6 flex flex-col items-center text-center">
-        <h3 className="text-pretty text-2xl font-medium lg:text-3xl font-work text-primary">
+      <div className=" flex flex-col items-center text-center mt-8 lg:mt-0 ">
+        <h3 className="text-pretty text-base lg:text-base font-work text-primary">
           {heading}
         </h3>
       </div>
-      <div className="pt-10 md:pt-16 lg:pt-4">
-        <div className="relative mx-auto flex items-center justify-center lg:max-w-5xl">
+      <div className="max-w-full pt-10 md:pt-10 lg:pt-8">
+        <div className="relative flex items-center justify-center lg:max-w-5xl">
           <Carousel
             opts={{ loop: true }}
             plugins={[AutoScroll({ playOnInit: true })]}
@@ -87,7 +87,7 @@ const TrustedBrands = ({
                   key={logo.id}
                   className="flex basis-1/3 justify-center pl-0 sm:basis-1/4 md:basis-1/5 lg:basis-1/6"
                 >
-                  <div className="mx-10 flex gap-4 shrink-0 justify-center items-center">
+                  <div className="mx-0 lg:mx-10 flex gap-4 shrink-0 justify-center items-center">
                     <div>
                       <img
                         src={logo.image}
