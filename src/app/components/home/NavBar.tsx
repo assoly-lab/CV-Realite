@@ -104,7 +104,7 @@ export const NavBar = () => {
                   className="hover:bg-[#EBFFFC] bg-white text-black"
                 >
                   <Link href="#link">
-                    <span className="text-nowrap font-inter">S'inscrire</span>
+                    <span className="text-nowrap font-inter">S&apos;inscrire</span>
                   </Link>
                 </Button>
               </div>

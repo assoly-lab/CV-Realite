@@ -309,7 +309,7 @@ export default function OurCoaches() {
             <SelectContent>
               <SelectGroup className="font-nunito">
                 <SelectItem value="all">
-                  Tous les niveaux d'expérience
+                  Tous les niveaux d&apos;expérience
                 </SelectItem>
                 <SelectItem value="5">5+ ans</SelectItem>
                 <SelectItem value="10">10+ ans</SelectItem>
@@ -348,7 +348,7 @@ export default function OurCoaches() {
               {member.category}
             </Badge>
             <p className="text-hover mt-1 text-xs text-center font-nunito">
-              {member.yearsOfExperience} années d'expérience
+              {member.yearsOfExperience} années d&apos;expérience
             </p>
             <p className="text-hover mt-1 text-xs text-center font-nunito">
               {member.sectors}

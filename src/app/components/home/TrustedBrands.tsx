@@ -7,6 +7,7 @@ import {
   CarouselContent,
   CarouselItem,
 } from "@/app/components/ui/carousel";
+import Image from "next/image";
 
 interface Logo {
   id: string;
@@ -89,10 +90,12 @@ const TrustedBrands = ({
                 >
                   <div className="mx-0 lg:mx-10 flex gap-4 shrink-0 justify-center items-center">
                     <div>
-                      <img
+                      <Image
                         src={logo.image}
                         alt={logo.description}
                         className={logo.className}
+                        width={100}
+                        height={100}
                       />
                     </div>
                   </div>
