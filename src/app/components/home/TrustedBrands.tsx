@@ -71,11 +71,6 @@ const TrustedBrands = ({
 }: Logos3Props) => {
   return (
     <section className="mb-20">
-      <div className=" flex flex-col items-center text-center mt-8 lg:mt-0 ">
-        <h3 className="text-pretty text-base lg:text-base font-work text-primary">
-          {heading}
-        </h3>
-      </div>
       <div className="max-w-full pt-10 md:pt-10 lg:pt-8">
         <div className="relative flex items-center justify-center lg:max-w-5xl">
           <Carousel
