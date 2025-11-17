@@ -344,7 +344,7 @@ export default function OurCoaches() {
             <p className="text-hover mt-1 text-xs text-center font-nunito">
               {member.expertise}
             </p>
-            <Badge variant="secondary" className="bg-primary text-white mt-2">
+            <Badge variant="secondary" className="bg-primary text-white mt-2 font-work">
               {member.category}
             </Badge>
             <p className="text-hover mt-1 text-xs text-center font-nunito">

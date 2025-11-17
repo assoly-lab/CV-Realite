@@ -12,28 +12,28 @@ const ContactUs = () => (
       </p>
       <div className="mt-14 w-full flex justify-center gap-8 ">
         <div className="text-center flex flex-col items-center">
-          <div className="h-12 w-12 flex items-center justify-center bg-primary/5 dark:bg-primary/10 text-primary rounded-full">
+          <div className="h-12 w-12 flex items-center justify-center bg-purple-100 text-purple-600 rounded-md">
             <MailIcon />
           </div>
           <h3 className="mt-6 font-semibold text-xl font-work text-primary">
             Email
           </h3>
           <Link
-            className="mt-4 font-medium text-primary underline"
+            className="mt-4 font-medium text-primary underline font-nunito"
             href="mailto:contact@cvrealite.ma"
           >
             contact@cvrealite.ma
           </Link>
         </div>
         <div className="text-center flex flex-col items-center">
-          <div className="h-12 w-12 flex items-center justify-center bg-primary/5 dark:bg-primary/10 text-primary rounded-full">
+          <div className="h-12 w-12 flex items-center justify-center bg-purple-100 text-purple-600 rounded-md">
             <PhoneIcon />
           </div>
           <h3 className="mt-6 font-semibold text-xl font-work text-primary">
             Whatsapp
           </h3>
           <Link
-            className="mt-4 font-medium text-primary underline"
+            className="mt-4 font-medium text-primary underline font-nunito"
             href="tel:+212665708366"
           >
             +212 6 65 70 83 66

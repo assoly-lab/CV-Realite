@@ -51,7 +51,7 @@ const Testimonials = () => {
           {testimonials.map((testimonial, index) => (
             <div
               key={index}
-              className="flex flex-col outline-solid outline-1 outline-background outline-r-0 px-6 py-8"
+              className="flex flex-col outline-solid outline-1 outline-purple-100 outline-r-0 px-6 py-8"
             >
               <div className="flex items-center justify-center gap-2">
                 <StarIcon className="w-6 h-6 fill-yellow-500 stroke-yellow-500" />
@@ -70,7 +70,7 @@ const Testimonials = () => {
                   </AvatarFallback>
                 </Avatar>
                 <div>
-                  <p className="text-lg font-semibold font-nunito text-primary">{testimonial.name}</p>
+                  <p className="text-lg font-semibold font-work text-primary">{testimonial.name}</p>
                 </div>
               </div>
             </div>

@@ -46,10 +46,10 @@ const OurServices = () => {
         <div className="mx-auto  grid w-[80%] lg:max-w-5xl gap-6 md:grid-cols-2">
           {feature.map((feature, idx) => (
             <div
-              className="bg-white flex flex-col justify rounded-lg p-6  md:p-8"
+              className="bg-white flex flex-col justify rounded-lg p-6  md:p-8 shadow-md"
               key={idx}
             >
-              <span className="bg-hover text-white mb-2 lg:mb-6 flex size-11 items-center justify-center rounded-full">
+              <span className="bg-purple-100 text-purple-600 mb-2 lg:mb-6 flex size-11 items-center justify-center rounded-md">
                 {feature.icon}
               </span>
               <div>

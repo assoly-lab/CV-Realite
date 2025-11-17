@@ -68,12 +68,12 @@ const Pricing = () => {
           <div
             key={plan.name}
             className={cn(
-              "relative rounded-lg p-6 bg-white border-2 h-full font-work w-full mx-0 md:mx-auto  md:w-[60%] lg:w-full lg:mx-0",
-              plan.isPopular ? "border-primary py-10" : "border-hover/50"
+              "flex flex-col relative rounded-lg p-6 bg-white border-2 h-full font-work w-full mx-0 md:mx-auto  md:w-[60%] lg:w-full lg:mx-0",
+              plan.isPopular ? "border-purple-600 py-10" : "border-hover/50"
             )}
           >
             {plan.isPopular && (
-              <Badge className="absolute top-0 right-1/2 translate-x-1/2 -translate-y-1/2 bg-[#FFA810]">
+              <Badge className="absolute top-0 right-1/2 translate-x-1/2 -translate-y-1/2 bg-purple-600">
                 POPULAIRE
               </Badge>
             )}
@@ -90,7 +90,7 @@ const Pricing = () => {
             <p className="mt-2 text-4xl font-bold text-primary">{plan.price}</p>
             <p className="mt-4 font-medium text-hover">{plan.description}</p>
             <Separator className="my-4 text-primary" />
-            <ul className="space-y-2">
+            <ul className="space-y-2 flex-1">
               {plan.features.map((feature) => (
                 <li key={feature} className="flex items-start gap-2 text-hover">
                   <CircleCheck className="h-4 shrink-0 w-4 mt-1 text-green-600" />
@@ -103,7 +103,7 @@ const Pricing = () => {
               className={cn(
                 "w-full mt-6 self-end",
                 plan.isPopular
-                  ? "bg-[#FFA810] hover:bg-[#FED070]"
+                  ? "bg-purple-600 hover:bg-purple-700"
                   : "bg-primary/80 hover:bg-primary"
               )}
             >

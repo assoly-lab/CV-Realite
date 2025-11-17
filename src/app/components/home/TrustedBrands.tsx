@@ -70,9 +70,9 @@ const TrustedBrands = ({
   ],
 }: Logos3Props) => {
   return (
-    <section className="mb-20">
-      <div className="max-w-full pt-10 md:pt-10 lg:pt-8">
-        <div className="relative flex items-center justify-center lg:max-w-5xl">
+    <section className="my-20">
+      <div className="max-w-7xl pt-10 md:pt-10 lg:pt-8">
+        <div className="relative flex items- justify-center lg:max-w-5xl">
           <Carousel
             opts={{ loop: true }}
             plugins={[AutoScroll({ playOnInit: true })]}
@@ -98,8 +98,8 @@ const TrustedBrands = ({
               ))}
             </CarouselContent>
           </Carousel>
-          <div className="bg-linear-to-r from-background absolute inset-y-0 left-0 w-12 to-transparent"></div>
-          <div className="bg-linear-to-l from-background absolute inset-y-0 right-0 w-12 to-transparent"></div>
+          {/*<div className="bg-linear-to-r from-background absolute inset-y-0 left-0 w-12 to-transparent"></div>*/}
+          {/*<div className="bg-linear-to-l from-background absolute inset-y-0 right-0 w-12 to-transparent"></div>*/}
         </div>
       </div>
     </section>

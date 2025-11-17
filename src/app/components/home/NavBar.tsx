@@ -41,7 +41,7 @@ export const NavBar = () => {
               <Link
                 href="/"
                 aria-label="home"
-                className={cn("flex items-center text-xl space-x-2 text-primary hover:text-hover font-extrabold",
+                className={cn("flex items-center text-xl space-x-2 text-purple-600 hover:text-purple-700 font-extrabold",
                 )}
               >
                 CV Réalité
@@ -52,9 +52,9 @@ export const NavBar = () => {
                 aria-label={menuState == true ? "Close Menu" : "Open Menu"}
                 className="relative z-20 -m-2.5 -mr-4 block cursor-pointer p-2.5 lg:hidden "
               >
-                <Menu className={cn("in-data-[state=active]:rotate-180 in-data-[state=active]:scale-0 in-data-[state=active]:opacity-0 m-auto size-6 duration-200 text-primary",
+                <Menu className={cn("in-data-[state=active]:rotate-180 in-data-[state=active]:scale-0 in-data-[state=active]:opacity-0 m-auto size-6 duration-200 text-purple-600",
                 )} />
-                <X className={cn("in-data-[state=active]:rotate-0 in-data-[state=active]:scale-100 in-data-[state=active]:opacity-100 absolute inset-0 m-auto size-6 -rotate-180 scale-0 opacity-0 duration-200 text-primary",
+                <X className={cn("in-data-[state=active]:rotate-0 in-data-[state=active]:scale-100 in-data-[state=active]:opacity-100 absolute inset-0 m-auto size-6 -rotate-180 scale-0 opacity-0 duration-200 text-purple-600",
                 )} />
               </button>
             </div>
@@ -93,7 +93,7 @@ export const NavBar = () => {
               <div className="flex w-full flex-col space-y-3 sm:flex-row sm:gap-3 sm:space-y-0 md:w-fit font-work">
                 <Button
                   asChild
-                  className="bg-[#FFA810] hover:bg-[#FED070]"
+                  className="bg-purple-600 hover:bg-purple-700"
                 >
                   <Link href="#link">
                     <span className="text-nowrap">Connexion</span>
@@ -101,7 +101,7 @@ export const NavBar = () => {
                 </Button>
                 <Button
                   asChild
-                  className="hover:bg-[#EBFFFC] bg-white text-black"
+                  className="hover:bg-[#EBFFFC] bg-white text-black border border-slate-300 hover:bg-purple-50"
                 >
                   <Link href="#link">
                     <span className="text-nowrap font-inter">S&apos;inscrire</span>

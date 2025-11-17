@@ -7,7 +7,7 @@ import Testimonials from "./components/home/Testimonials";
 
 export default function Home() {
   return (
-      <main>
+      <main className="bg-gradient-to-br from-slate-50 via-blue-50 to-slate-50">
         <Hero /> 
         <OurServices />
         <OurCoaches />
